@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="K AI & Security Engineer" width="100%" />
+  <img src="./banner.svg" alt="K AI & Security Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -38,8 +38,8 @@ const me = {
 ## 📂 Featured projects
 
 <p align="center">
-  <a href="https://github.com/Kix5/LLaMA-API-Fuzz"><img src="./assets/project-1.svg" alt="LLaMA-API-Fuzz" width="49%" /></a>
-  <a href="https://github.com/Kix5/UAV-UTM"><img src="./assets/project-2.svg" alt="UAV Traffic Management with Multi-Agent RL" width="49%" /></a>
+  <a href="https://github.com/Kix5/LLaMA-API-Fuzz"><img src="./project-1.svg" alt="LLaMA-API-Fuzz" width="49%" /></a>
+  <a href="https://github.com/Kix5/UAV-UTM"><img src="./project-2.svg" alt="UAV Traffic Management with Multi-Agent RL" width="49%" /></a>
 </p>
 
 <details>
@@ -85,4 +85,4 @@ const me = {
   <sub>Thanks for stopping by my corner of GitHub.</sub>
 </p>
 
-<img src="./assets/footer.svg" alt="" width="100%" />
+<img src="./footer.svg" alt="" width="100%" />
