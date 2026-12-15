@@ -38,8 +38,8 @@ const me = {
 ## 📂 Featured projects
 
 <p align="center">
-  <a href="https://github.com/Kix5/LLaMA-API-Fuzz"><img src="./project-1.svg" alt="LLaMA-API-Fuzz" width="49%" /></a>
-  <a href="https://github.com/Kix5/UAV-UTM"><img src="./project-2.svg" alt="UAV Traffic Management with Multi-Agent RL" width="49%" /></a>
+  <a href="https://github.com/Kix5/LLaMA-api-Fuzzer"><img src="./project-1.svg" alt="LLaMA-API-Fuzz" width="49%" /></a>
+  <a href="https://github.com/Kix5/utm-marl"><img src="./project-2.svg" alt="UAV Traffic Management with Multi-Agent RL" width="49%" /></a>
 </p>
 
 <details>
