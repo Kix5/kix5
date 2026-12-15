@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Khadija Mubarak — AI & Security Engineer" width="100%" />
+  <img src="./assets/banner.svg" alt="K AI & Security Engineer" width="100%" />
 </p>
 
 <p align="center">
