@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="K AI & Security Engineer" width="100%" />
+  <img src="./banner.svg" alt="Kix5 — AI & Security Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khadija-a-168bb2282/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF6B8B?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn" /></a>
-  <a href="mailto:khadija.2mohsen@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-FFB547?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>
+  <a href="mailto:ka26886948@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-FFB547?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Kix5&style=for-the-badge&color=FF6B8B&labelColor=0F172A&label=Profile+views" alt="Profile views" />
 </p>
 
